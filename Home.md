@@ -20,8 +20,8 @@ Welcome to the global-game-jam-2022 wiki!
 ### (during a merge request review)
 6. Resolve any compatibility problems that arise with main branch
 7. Assign & Inform merge request reviewer
-7.c. Optimize/Refactor code
-7.d. Redo steps #0-3, then return to step 6.
+7.b. Optimize/Refactor code
+7.c. Redo steps #0-3, then return to step 6.
 
 8. You should be able to merge your branch after approval via GitHub's interface
 
