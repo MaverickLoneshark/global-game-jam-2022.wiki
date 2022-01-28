@@ -19,7 +19,7 @@ Welcome to the global-game-jam-2022 wiki!
 
 ### (during a merge request review)
 6. Resolve any compatibility problems that arise with main branch
-7. Inform merge request reviewer
+7. Assign & Inform merge request reviewer
 7.c. Optimize/Refactor code
 7.d. Redo steps #0-3, then return to step 6.
 
