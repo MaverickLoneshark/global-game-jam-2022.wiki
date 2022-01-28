@@ -4,13 +4,13 @@ Welcome to the global-game-jam-2022 wiki!
 
 ## Git Workflow guideline:
 ### (local workflow)
-0. `pull` from `main` to get the latest production branch updates
-1. `add` your desired changes to stage them for the next commit
-2. `commit` to create a save point for your new work
-3. `push` to copy your saved work to the GitHub server
+0. `git pull` from `main` to get the latest production branch updates
+1. `git add` your desired changes to stage them for the next commit
+2. `git commit` to create a save point for your new work
+3. `git push` to copy your saved work to the GitHub server
 
 ### (remote workflow)
-0. `pull` from your branch
+0. `git pull` from your branch
 1. goto local workflow step 0
 
 ### (when it's time to merge into the production branch)
@@ -26,5 +26,5 @@ Welcome to the global-game-jam-2022 wiki!
 8. You should be able to merge your branch after approval via GitHub's interface
 
 ### (SOMETHING WENT WRONG, AND NOW NOTHING WORKS! HELP ME!)
-0. `log` should tell you what the last commit tags were
-1. `reset --hard <commit tag>` will restore your branch to as it was for that `<commit tag>`
+0. `git log` should tell you what the last commit tags were
+1. `git reset --hard <commit tag>` will restore your branch to as it was for that `<commit tag>`
