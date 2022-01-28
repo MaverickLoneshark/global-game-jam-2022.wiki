@@ -5,7 +5,7 @@ Welcome to the global-game-jam-2022 wiki!
 ## Git Workflow guideline:
 ### (local workflow)
 0. `pull` from `main` to get the latest production branch updates
-1. `add` to establish your new changes
+1. `add` your desired changes to stage them for the next commit
 2. `commit` to create a save point for your new work
 3. `push` to copy your saved work to the GitHub server
 
@@ -24,3 +24,7 @@ Welcome to the global-game-jam-2022 wiki!
 7.d. Redo steps #0-3, then return to step 6.
 
 8. You should be able to merge your branch after approval via GitHub's interface
+
+(SOMETHING WENT WRONG, AND NOW NOTHING WORKS! HELP ME!)
+0. `log` should tell you what the last commit tags were
+1. `reset --hard` <commit tag> will restore your branch to as it was for that <commit tag>
