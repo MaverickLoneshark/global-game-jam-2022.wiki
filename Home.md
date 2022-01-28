@@ -25,6 +25,6 @@ Welcome to the global-game-jam-2022 wiki!
 
 8. You should be able to merge your branch after approval via GitHub's interface
 
-(SOMETHING WENT WRONG, AND NOW NOTHING WORKS! HELP ME!)
+### (SOMETHING WENT WRONG, AND NOW NOTHING WORKS! HELP ME!)
 0. `log` should tell you what the last commit tags were
 1. `reset --hard` <commit tag> will restore your branch to as it was for that <commit tag>
