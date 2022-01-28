@@ -27,4 +27,4 @@ Welcome to the global-game-jam-2022 wiki!
 
 ### (SOMETHING WENT WRONG, AND NOW NOTHING WORKS! HELP ME!)
 0. `log` should tell you what the last commit tags were
-1. `reset --hard` [commit tag] will restore your branch to as it was for that [commit tag]
+1. `reset --hard <commit tag>` will restore your branch to as it was for that `<commit tag>`
